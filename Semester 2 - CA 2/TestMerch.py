@@ -103,6 +103,12 @@ class TestMerch(unittest.TestCase):
         final_price = calculate_discount(order_value)
         self.assertEqual(final_price, None)
 
+    # Rounding
+    def test_round_down(self):
+        order_value = 75.16
+        final_price = calculate_discount(order_value)
+        self.assertEqual(final_price, 71.40)
+
 
 if __name__ == "__main__":
     unittest.main()

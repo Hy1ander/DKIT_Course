@@ -22,6 +22,11 @@ class TestMerch(unittest.TestCase):
         final_price = calculate_discount(order_value)
         self.assertEqual(final_price, 135.00)
 
+    def test_fifteen_percent(self):
+        order_value = 300
+        final_price = calculate_discount(order_value)
+        self.assertEqual(final_price, 255.00)
+
 
 if __name__ == "__main__":
     unittest.main()

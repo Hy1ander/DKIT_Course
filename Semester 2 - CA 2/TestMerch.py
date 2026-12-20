@@ -27,6 +27,11 @@ class TestMerch(unittest.TestCase):
         final_price = calculate_discount(order_value)
         self.assertEqual(final_price, 255.00)
 
+    def test_negative_order(self):
+        order_value = -20
+        final_price = calculate_discount(order_value)
+        self.assertEqual(final_price, None)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -52,6 +52,12 @@ class TestMerch(unittest.TestCase):
         final_price = calculate_discount(order_value)
         self.assertEqual(final_price, None)
 
+    # Boundary value analysis
+    def test_below_zero(self):
+        order_value = -0.01
+        final_price = calculate_discount(order_value)
+        self.assertEqual(final_price, None)
+
 
 if __name__ == "__main__":
     unittest.main()

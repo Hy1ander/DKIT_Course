@@ -32,6 +32,11 @@ class TestMerch(unittest.TestCase):
         final_price = calculate_discount(order_value)
         self.assertEqual(final_price, None)
 
+    def test_over_limit(self):
+        order_value = 12000
+        final_price = calculate_discount(order_value)
+        self.assertEqual(final_price, None)
+
 
 if __name__ == "__main__":
     unittest.main()

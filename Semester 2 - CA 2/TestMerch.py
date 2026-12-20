@@ -1,0 +1,17 @@
+# CA2 - Discount comparison
+
+import unittest
+from Merch import calculate_discount
+
+
+class TestMerch(unittest.TestCase):
+
+    # Equivalence partitioning
+    def test_no_discount(self):
+        order_value = 25
+        final_price = calculate_discount(order_value)
+        self.assertEqual(final_price, 25.00)
+
+
+if __name__ == "__main__":
+    unittest.main()
